@@ -149,6 +149,7 @@ coze-coding-ai db upgrade
 ### 2. 数据库连接失败
 
 检查 Supabase 服务是否可用，以及 RLS 策略是否正确配置。
+或使用本地数据库
 
 ### 3. 置信度低于阈值
 
