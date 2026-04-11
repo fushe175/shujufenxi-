@@ -12,7 +12,7 @@ services:
       - "8000:8000"
     environment:
       # LLM 配置
-      - LLM_MODEL=doubao-seed-2-0-lite-260215
+      - LLM_MODEL=qwen-plus
       - LLM_TEMPERATURE=0.3
       # 置信度阈值
       - CONFIDENCE_THRESHOLD=0.7
