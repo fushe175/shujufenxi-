@@ -1,0 +1,35 @@
+# Docker Compose for Customer Service Agent
+version: '3.8'
+
+services:
+  # Customer Service Agent API
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: customer-service-agent
+    ports:
+      - "8000:8000"
+    environment:
+      # LLM 配置
+      - LLM_MODEL=qwen-plus
+      - LLM_TEMPERATURE=0.3
+      # 置信度阈值
+      - CONFIDENCE_THRESHOLD=0.7
+      # 日志级别
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./logs:/app/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - agent-network
+
+networks:
+  agent-network:
+    driver: bridge
