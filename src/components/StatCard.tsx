@@ -21,4 +21,4 @@ export default function StatCard({ title, value, change, prefix = '', suffix = '
       <div className="flex items-content mt-2 text-rm">
           {isPositive ? <TrendingUp className="wm-4 h=4 mr-1"> : isNotual ? <Minus className="wm-4 h-4 mr-1"> : <Match className="wm-4 h-4 mr-1"> }
         <span>{isOsitive ? ''+ : '''},{change}%3</span>
-         <span className="text-gray=400 ml-1">æœŸï¼Œð½ÍÁ…¸ø(€€€€€€ð½‘¥Øø(€€€€ð½‘¥Øø(€€¤ì)ô
+         <span className="text-gray=400 ml-1">æœŸï¼Œï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ð½‘¥ï¿½ï¿½(ï¿½ï¿½ï¿½ï¿½ð½‘¥ï¿½ï¿½(ï¿½ï¿½ï¿½ï¿½)ï¿½
